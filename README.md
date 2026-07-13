@@ -87,9 +87,9 @@ backend/src/main/resources/application.properties
 Example:
 
 ```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/course_registration
-spring.datasource.username=your_username
-spring.datasource.password=your_password
+spring.datasource.url=jdbc:mysql://localhost:3306/course_reg_sym
+spring.datasource.username=root
+spring.datasource.password=Deva@2005
 ```
 
 ### 4. Run the Spring Boot Application
