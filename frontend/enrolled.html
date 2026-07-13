@@ -1,0 +1,61 @@
+<html>
+  <head>
+    <title>Enrolled Courses</title>
+    <script src="myscript.js"></script>
+    <style>
+      body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fafc;
+}
+
+table {
+  width: 50%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #1b2847;  
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tr:nth-child(even) {
+  background-color: #f1f5f9;  
+}
+
+tr:hover {
+  background-color: #e0f2fe;  
+}
+
+    </style>
+  </head>
+  <body>
+    <center>
+    <h2>Enrolled Students</h2><br>
+    <table align="center" border="1">
+      <tr align="center" style="background-color: lightblue;">
+        <th width="150">Name</th>
+        <th width="150">Email Id</th>
+        <th width="150">Course Name</th>
+      </tr>
+      <tbody align="center" id="enrolledTable"></tbody>
+    </table>
+  </center>
+    <script type="text/javascript">
+      window.onload=function(){
+        showEnrolledCourses();
+      }
+    </script>
+  </body>
+</html>

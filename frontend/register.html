@@ -1,0 +1,48 @@
+<html>
+  <head>
+    <title>Register Course</title>
+    <style>
+      body{
+        padding-top: 50px;
+      }
+      .submit{
+        padding: 10px 100px 10px 100px;
+        border: 1px solid black;
+        border-radius: 2px;
+        background-color: green;
+        font-weight: bold;
+      }
+      .in{
+        padding: 10px 40px 10px 40px;
+        border: 1px solid black;
+        border-radius: 2px;
+      }
+      #course{
+        padding: 10px 65px 10px 65px;
+        border: 1px solid black;
+      }
+    </style>
+  </head>
+  <body>
+    <center>
+    <h2>Register Courses</h2>
+    <h3>Kickstart with an excitig course 🚀</h3>
+    <form action="http://localhost:8081/courses/register" method="post">
+      <label class="text" for="name">Enter your name:</label><br>
+      <input class="in" type="text" name="name"><br><br>
+      <label class="text" for="email">Enter your email:</label><br>
+      <input class="in" type="text" name="emailId"><br><br>
+      <label class="text" for="course">Choose a Course:</label><br>
+      <select id="course" name="courseName">
+        <option value="Java Essentials">Java Essentials</option>
+        <option value="Python for ML">Python for ML</option>
+        <option value="Spring Boot">Spring Boot</option>
+      </select>
+      <br><br>
+      <button class="submit" type="submit">Submit</button>
+    </form>
+  </center>
+  </script>
+  
+  </body>
+</html>
